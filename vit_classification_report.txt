@@ -1,0 +1,15 @@
+VIT-B/16 CLASSIFICATION REPORT
+--------------------------------
+                           precision    recall  f1-score   support
+
+      Potato_Early_Blight     0.9887    0.9831    0.9859       712
+           Potato_Healthy     0.9851    0.9865    0.9858       668
+           Tomato_Healthy     0.9951    1.0000    0.9975       202
+Tomato_Septoria_Leaf_Spot     0.9598    0.9835    0.9715       243
+ Tomato_Verticillium_Wilt     0.9691    0.9307    0.9495       101
+
+                 accuracy                         0.9834      1926
+                macro avg     0.9795    0.9768    0.9781      1926
+             weighted avg     0.9834    0.9834    0.9834      1926
+
+Overall Accuracy: 0.9834 (98.34%)
